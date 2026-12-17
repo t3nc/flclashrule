@@ -2,6 +2,8 @@
 # 由 scripts/build_rules.py 自动生成，请勿手动修改本文件（自定义条目请写到 MyDriect.yaml / MyProxy.yaml 或脚本 EXTRA 中）
 # 数据来源: MetaCubeX/meta-rules-dat geosite/category-ai-chat-!cn ; MetaCubeX/meta-rules-dat geosite/openai ; MetaCubeX/meta-rules-dat geosite/anthropic ; MetaCubeX/meta-rules-dat geosite/google-gemini ; MetaCubeX/meta-rules-dat geosite/perplexity ; MetaCubeX/meta-rules-dat geosite/xai ; MetaCubeX/meta-rules-dat geosite/cursor ; MetaCubeX/meta-rules-dat geosite/github-copilot ; MetaCubeX/meta-rules-dat geosite/poe ; MetaCubeX/meta-rules-dat geosite/huggingface
 payload:
+    - +.10web.io
+    - +.a0.dev
     - +.adept.ai
     - +.agentclientprotocol.com
     - +.ai.google.dev
@@ -24,6 +26,7 @@ payload:
     - +.alkalimakersuite-pa.clients.google.com
     - +.alkalimakersuite-pa.clients6.google.com
     - +.all-hands.dev
+    - +.alpha3d.io
     - +.alphaxiv.org
     - +.ampcode.com
     - +.andisearch.com
@@ -47,9 +50,11 @@ payload:
     - +.asia-east1-aiplatform.googleapis.com
     - +.asia-northeast1-aiplatform.googleapis.com
     - +.asia-southeast1-aiplatform.googleapis.com
+    - +.askyourpdf.com
     - +.assemblyai.com
     - +.augmentcode.com
     - +.auphonic.com
+    - +.backflip.ai
     - +.bard.google.com
     - +.baseten.co
     - +.beam.ai
@@ -62,6 +67,7 @@ payload:
     - +.boomy.com
     - +.botpress.com
     - +.braintrust.dev
+    - +.brandmark.io
     - +.builder.io
     - +.captions.ai
     - +.cartesia.ai
@@ -70,10 +76,12 @@ payload:
     - +.character.ai
     - +.chat.com
     - +.chat.mistral.ai
+    - +.chatbase.co
     - +.chatbotclaude.com
     - +.chatgpt.com
     - +.chatgpt.livekit.cloud
     - +.chatgpt.site
+    - +.chatpdf.com
     - +.chub.ai
     - +.chutes.ai
     - +.cici.com
@@ -135,6 +143,7 @@ payload:
     - +.copilotprodattachments.blob.core.windows.net
     - +.copy.ai
     - +.copyleaks.com
+    - +.coreweave.com
     - +.coze.com
     - +.create.xyz
     - +.crewai.com
@@ -144,6 +153,7 @@ payload:
     - +.cursor.sh
     - +.cursorapi.com
     - +.cursorvm.com
+    - +.customgpt.ai
     - +.d-id.com
     - +.daily-cloudcode-pa.googleapis.com
     - +.databutton.com
@@ -170,6 +180,7 @@ payload:
     - +.dreamstudio.ai
     - +.duck.ai
     - +.duckduckgo.ai
+    - +.durable.co
     - +.dust.tt
     - +.edenai.co
     - +.elai.io
@@ -177,9 +188,11 @@ payload:
     - +.elevenlabs.io
     - +.elevenlabsusercontent.com
     - +.elicit.com
+    - +.emergent.sh
     - +.envato-static.com
     - +.envato.com
     - +.envatousercontent.com
+    - +.equals.com
     - +.europe-west1-aiplatform.googleapis.com
     - +.europe-west4-aiplatform.googleapis.com
     - +.evoto.ai
@@ -198,6 +211,7 @@ payload:
     - +.flow.google
     - +.flow.google.com
     - +.flowith.io
+    - +.formulabot.com
     - +.g.ai
     - +.gamma.app
     - +.gateway.ai.cloudflare.com
@@ -229,6 +243,7 @@ payload:
     - +.grokbot.com
     - +.grokipedia.com
     - +.groq.com
+    - +.gumloop.com
     - +.h2o.ai
     - +.hailuoai.video
     - +.haiper.ai
@@ -244,6 +259,8 @@ payload:
     - +.huggingface.co
     - +.huggingface.com
     - +.humanloop.com
+    - +.humata.ai
+    - +.hyper3d.ai
     - +.hyperbolic.xyz
     - +.hyperwriteai.com
     - +.iask.ai
@@ -251,6 +268,7 @@ payload:
     - +.imagine.art
     - +.inference.ai.azure.com
     - +.inflection.ai
+    - +.interiorai.com
     - +.invideo.io
     - +.inworld.ai
     - +.iris.ai
@@ -260,9 +278,11 @@ payload:
     - +.jetbrains.ai
     - +.jules.google
     - +.jules.google.com
+    - +.kaedim3d.com
     - +.kaggle.com
     - +.kagi.com
     - +.kaiber.ai
+    - +.kapwing.com
     - +.kimi.ai
     - +.kiro.dev
     - +.kits.ai
@@ -272,10 +292,12 @@ payload:
     - +.komo.ai
     - +.krea.ai
     - +.krisp.ai
+    - +.labelbox.com
     - +.labs.google
     - +.labs.google.com
     - +.labstailwind.pa.googleapis.com
     - +.lalal.ai
+    - +.lambda.ai
     - +.lamini.ai
     - +.langchain.com
     - +.langfuse.com
@@ -292,6 +314,7 @@ payload:
     - +.llama.com
     - +.lmarena.ai
     - +.lmstudio.ai
+    - +.looka.com
     - +.loudly.com
     - +.lovable.app
     - +.lovable.dev
@@ -307,7 +330,10 @@ payload:
     - +.manus.im
     - +.manuscdn.com
     - +.marscode.com
+    - +.masterpiecex.com
+    - +.mathpix.com
     - +.mem.ai
+    - +.meshy.ai
     - +.meta.ai
     - +.metaaiusercontent.com
     - +.metaaivm.com
@@ -315,6 +341,7 @@ payload:
     - +.minimax.io
     - +.mistral.ai
     - +.mistral.com
+    - +.mixo.io
     - +.modal.com
     - +.models.ai.azure.com
     - +.moises.ai
@@ -326,6 +353,7 @@ payload:
     - +.mubert.com
     - +.murf.ai
     - +.muse.ai
+    - +.n8n.io
     - +.napkin.ai
     - +.nebius.com
     - +.neptune.ai
@@ -342,6 +370,7 @@ payload:
     - +.nousresearch.com
     - +.novelai.net
     - +.novita.ai
+    - +.numerous.ai
     - +.oaistatic.com
     - +.oaistatsig.com
     - +.oaiusercontent.com
@@ -365,6 +394,7 @@ payload:
     - +.otter.ai
     - +.oystermercury.top
     - +.palette.fm
+    - +.pdf.ai
     - +.pebblely.com
     - +.perplexity.ai
     - +.perplexity.com
@@ -404,6 +434,7 @@ payload:
     - +.qwen.ai
     - +.qwen.com
     - +.qwenlm.ai
+    - +.rask.ai
     - +.reclaim.ai
     - +.recraft.ai
     - +.refact.ai
@@ -424,11 +455,15 @@ payload:
     - +.retellai.com
     - +.robinfrontend-pa.googleapis.com
     - +.roocode.com
+    - +.roomgpt.io
+    - +.rows.com
+    - +.runpod.io
     - +.runwayml.com
     - +.rytr.me
     - +.sambanova.ai
     - +.same.new
     - +.sana.ai
+    - +.scale.com
     - +.scispace.com
     - +.scite.ai
     - +.seaart.ai
@@ -440,6 +475,7 @@ payload:
     - +.sider.ai
     - +.sierra.ai
     - +.skywork.ai
+    - +.sloyd.ai
     - +.smith.langchain.com
     - +.sora.com
     - +.soundraw.io
@@ -449,6 +485,7 @@ payload:
     - +.speechmatics.com
     - +.spicychat.ai
     - +.spicywriter.com
+    - +.spline.design
     - +.stability.ai
     - +.stackblitz.com
     - +.stealthgpt.ai
@@ -496,6 +533,7 @@ payload:
     - +.v0.dev
     - +.vanceai.com
     - +.vapi.ai
+    - +.vast.ai
     - +.veed.io
     - +.vellum.ai
     - +.vibes.ai

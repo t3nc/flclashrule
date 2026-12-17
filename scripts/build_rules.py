@@ -116,7 +116,7 @@ AI_CODE_EXTRA = [
     "+.production-copilot-host-westus.webpubsub.azure.com", "+.designer.microsoft.com", "+.firefly.adobe.com",
 ]
 
-# 图像生成 / 修图 / 设计
+# 图像生成 / 修图 / 设计 / 3D
 AI_IMAGE_EXTRA = [
     "+.midjourney.com", "+.ideogram.ai", "+.leonardo.ai", "+.krea.ai",
     "+.playground.com", "+.recraft.ai", "+.stability.ai", "+.bfl.ai",
@@ -128,10 +128,13 @@ AI_IMAGE_EXTRA = [
     "+.letsenhance.io", "+.evoto.ai", "+.artbreeder.com", "+.wombo.ai",
     "+.pixai.art", "+.yodayo.com", "+.mage.space", "+.lexica.art",
     "+.prompthero.com", "+.imagine.art", "+.headshotpro.com", "+.aragon.ai",
-    "+.neural.love", "+.remini.ai",
+    "+.neural.love", "+.remini.ai", "+.tripo3d.ai", "+.meshy.ai",
+    "+.hyper3d.ai", "+.kaedim3d.com", "+.sloyd.ai", "+.alpha3d.io",
+    "+.masterpiecex.com", "+.backflip.ai", "+.spline.design", "+.interiorai.com",
+    "+.roomgpt.io", "+.looka.com", "+.brandmark.io",
 ]
 
-# 视频生成 / 数字人
+# 视频生成 / 数字人 / 视频编辑与配音
 AI_VIDEO_EXTRA = [
     "+.runwayml.com", "+.pika.art", "+.pixverse.ai", "+.haiper.ai",
     "+.genmo.ai", "+.moonvalley.com", "+.synthesia.io", "+.heygen.com",
@@ -140,7 +143,7 @@ AI_VIDEO_EXTRA = [
     "+.invideo.io", "+.pictory.ai", "+.fliki.ai", "+.kaiber.ai",
     "+.wondercraft.ai", "+.hedra.com", "+.viggle.ai", "+.ltx.studio",
     "+.wonderdynamics.com", "+.akool.com", "+.deepbrain.io", "+.vidu.com",
-    "+.vidu.studio", "+.vidnoz.com",
+    "+.vidu.studio", "+.vidnoz.com", "+.kapwing.com", "+.rask.ai",
 ]
 
 # 音频 / 音乐 / 语音合成 / 会议记录
@@ -157,15 +160,16 @@ AI_AUDIO_EXTRA = [
     "+.cartesia.ai", "+.voice.ai", "+.fish.audio",
 ]
 
-# 学术研究 / 论文检索 / 学习平台
+# 学术研究 / 论文检索 / PDF 阅读 / 学习平台
 AI_RESEARCH_EXTRA = [
     "+.elicit.com", "+.consensus.app", "+.scispace.com", "+.typeset.io",
     "+.semanticscholar.org", "+.researchrabbit.ai", "+.connectedpapers.com", "+.undermind.ai",
     "+.scite.ai", "+.iris.ai", "+.litmaps.com", "+.alphaxiv.org",
-    "+.kaggle.com", "+.deeplearning.ai", "+.fast.ai",
+    "+.kaggle.com", "+.deeplearning.ai", "+.fast.ai", "+.chatpdf.com",
+    "+.pdf.ai", "+.humata.ai", "+.askyourpdf.com", "+.mathpix.com",
 ]
 
-# 智能体 / 自动化 / 办公协作
+# 智能体 / 自动化 / 办公协作 / 表格 / 建站 / 客服
 AI_AGENT_EXTRA = [
     "+.lindy.ai", "+.relevanceai.com", "+.beam.ai", "+.cognosys.ai",
     "+.superagent.sh", "+.crewai.com", "+.botpress.com", "+.voiceflow.com",
@@ -175,10 +179,13 @@ AI_AGENT_EXTRA = [
     "+.tome.app", "+.beautiful.ai", "+.decktopus.com", "+.presentations.ai",
     "+.plusdocs.com", "+.pitch.com", "+.napkin.ai", "+.taskade.com",
     "+.motion.app", "+.reclaim.ai", "+.superhuman.com", "+.shortwave.com",
-    "+.lavender.ai",
+    "+.lavender.ai", "+.rows.com", "+.formulabot.com", "+.numerous.ai",
+    "+.equals.com", "+.durable.co", "+.mixo.io", "+.10web.io",
+    "+.emergent.sh", "+.a0.dev", "+.chatbase.co", "+.customgpt.ai",
+    "+.gumloop.com", "+.n8n.io",
 ]
 
-# 模型 API / 推理基础设施 / 云 AI 端点
+# 模型 API / 推理基础设施 / GPU 云 / 数据标注 / 云 AI 端点
 AI_INFRA_EXTRA = [
     "+.fal.ai", "+.fal.run", "+.portkey.ai", "+.helicone.ai",
     "+.litellm.ai", "+.requesty.ai", "+.withmartian.com", "+.notdiamond.ai",
@@ -191,7 +198,8 @@ AI_INFRA_EXTRA = [
     "+.openai.azure.com", "+.cognitiveservices.azure.com", "+.services.ai.azure.com", "+.inference.ai.azure.com",
     "+.models.ai.azure.com", "+.aiplatform.googleapis.com", "+.us-central1-aiplatform.googleapis.com", "+.us-east4-aiplatform.googleapis.com",
     "+.us-west1-aiplatform.googleapis.com", "+.europe-west1-aiplatform.googleapis.com", "+.europe-west4-aiplatform.googleapis.com", "+.asia-southeast1-aiplatform.googleapis.com",
-    "+.asia-northeast1-aiplatform.googleapis.com", "+.asia-east1-aiplatform.googleapis.com",
+    "+.asia-northeast1-aiplatform.googleapis.com", "+.asia-east1-aiplatform.googleapis.com", "+.runpod.io", "+.vast.ai",
+    "+.lambda.ai", "+.coreweave.com", "+.scale.com", "+.labelbox.com",
 ]
 
 AI_EXTRA = (
