@@ -10,8 +10,9 @@ FlClash / mihomo（Clash.Meta）分流规则文件仓库。
 | --- | --- | --- | --- |
 | `MyDriect.yaml` | domain | 自定义直连白名单（手工维护，优先级最高）：自有域名、Cloudflare、Google 中国接口、国内 CDN 等 | `DIRECT` |
 | `MyProxy.yaml` | domain | 自定义代理白名单（手工维护） | `proxy` |
-| `ads.yaml` | domain | 通用广告 / 追踪域名（MetaCubeX `category-ads-all`） | `广告`（默认 REJECT） |
+| `ads.yaml` | domain | 通用广告 / 追踪域名兜底（MetaCubeX `category-ads-all`，916 条） | `广告`（默认 REJECT） |
 | `ads-fanqie.yaml` | classical | 番茄小说 / 字节系广告专项（由 `adrules/fanqie.txt` 转换） | `广告` |
+| `ads-big.yaml`（主配置直接引用） | domain | 主配置另引用的**完整版广告大列表**：`217heidai/adblockfilters` 的 `adblockmihomo.yaml`（约 28 万条，聚合 AdGuard / EasyList / OISD / StevenBlack 等，每 8 小时更新），不走本仓库 | `广告` |
 | `ai.yaml` | domain | 海外 AI 服务全集：对话大模型（OpenAI/Anthropic/Gemini/Grok/Perplexity/Mistral 等）/ AI 编程（Cursor/Windsurf/Copilot/Devin 等）/ 图像（Midjourney/Flux/Ideogram 等）/ 视频（Runway/Pika/HeyGen 等）/ 音频（ElevenLabs/Suno 等）/ 学术 / 智能体 / 模型 API，共 600+ 域名 | `AI` |
 | `ai-cn.yaml` | domain | 国内 AI 服务：DeepSeek / 豆包 / 通义 / 元宝 / Kimi / 智谱 / MiniMax / 可灵 / Trae 等（MetaCubeX `category-ai-cn`） | `DIRECT` |
 | `google.yaml` | domain | Google 全系 | `Google` |
