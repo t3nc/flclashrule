@@ -1,40 +1,86 @@
-# AI 服务：OpenAI / Anthropic / Gemini / Perplexity / Grok / Cursor / Copilot 等
+# 海外 AI 服务全集：对话大模型 / AI 编程 / 图像 / 视频 / 音频 / 学术 / 智能体 / 模型 API
 # 由 scripts/build_rules.py 自动生成，请勿手动修改本文件（自定义条目请写到 MyDriect.yaml / MyProxy.yaml 或脚本 EXTRA 中）
 # 数据来源: MetaCubeX/meta-rules-dat geosite/category-ai-chat-!cn ; MetaCubeX/meta-rules-dat geosite/openai ; MetaCubeX/meta-rules-dat geosite/anthropic ; MetaCubeX/meta-rules-dat geosite/google-gemini ; MetaCubeX/meta-rules-dat geosite/perplexity ; MetaCubeX/meta-rules-dat geosite/xai ; MetaCubeX/meta-rules-dat geosite/cursor ; MetaCubeX/meta-rules-dat geosite/github-copilot ; MetaCubeX/meta-rules-dat geosite/poe ; MetaCubeX/meta-rules-dat geosite/huggingface
 payload:
+    - +.adept.ai
     - +.agentclientprotocol.com
+    - +.ai.google.dev
     - +.ai.meta.com
     - +.ai.studio
+    - +.ai21.com
+    - +.aicode.clients.google.com
     - +.aicode.googleapis.com
     - +.aida.googleapis.com
     - +.aidemos.meta.com
+    - +.aider.chat
+    - +.aimlapi.com
+    - +.aiplatform.googleapis.com
     - +.aisandbox-pa.googleapis.com
     - +.aistudio.google.com
+    - +.aiva.ai
+    - +.akool.com
+    - +.aleph-alpha.com
+    - +.alkalicore-pa.clients.google.com
+    - +.alkalimakersuite-pa.clients.google.com
+    - +.alkalimakersuite-pa.clients6.google.com
+    - +.all-hands.dev
+    - +.alphaxiv.org
+    - +.ampcode.com
+    - +.andisearch.com
     - +.ant.dev
     - +.anthropic.com
     - +.anthropic.team
+    - +.antigravity-pa.googleapis.com
     - +.antigravity-unleash.goog
     - +.antigravity.google
     - +.antigravity.google.com
+    - +.antigravity.googleapis.com
     - +.antspace.dev
+    - +.anyscale.com
     - +.anythingllm.com
+    - +.appsgenaiserver-pa.googleapis.com
+    - +.aragon.ai
     - +.arena.ai
+    - +.arize.com
+    - +.artbreeder.com
     - +.artificialanalysis.ai
+    - +.asia-east1-aiplatform.googleapis.com
+    - +.asia-northeast1-aiplatform.googleapis.com
+    - +.asia-southeast1-aiplatform.googleapis.com
+    - +.assemblyai.com
+    - +.augmentcode.com
+    - +.auphonic.com
     - +.bard.google.com
+    - +.baseten.co
+    - +.beam.ai
+    - +.beatoven.ai
+    - +.beautiful.ai
+    - +.bfl.ai
     - +.blackbox.ai
+    - +.bland.ai
     - +.bolt.new
+    - +.boomy.com
+    - +.botpress.com
+    - +.braintrust.dev
+    - +.builder.io
+    - +.captions.ai
+    - +.cartesia.ai
     - +.cerebras.ai
+    - +.chai-research.com
     - +.character.ai
     - +.chat.com
+    - +.chat.mistral.ai
     - +.chatbotclaude.com
     - +.chatgpt.com
     - +.chatgpt.livekit.cloud
     - +.chatgpt.site
+    - +.chub.ai
     - +.chutes.ai
     - +.cici.com
     - +.ciciai.com
     - +.ciciaicdn.com
     - +.civitai.com
+    - +.clarifai.com
     - +.clau.de
     - +.claude.ai
     - +.claude.app
@@ -49,24 +95,48 @@ payload:
     - +.claudestudio.com
     - +.claudeusercontent.com
     - +.clawhub.ai
+    - +.cleanup.pictures
+    - +.cleanvoice.ai
     - +.cline.bot
     - +.clipdrop.co
+    - +.cloudaicompanion.googleapis.com
+    - +.cloudcode-pa.googleapis.com
+    - +.codegen.com
     - +.codeium.com
     - +.codeiumdata.com
     - +.coderabbit.ai
     - +.coderabbit.gallery.vsassets.io
+    - +.codium.ai
+    - +.cognition.ai
+    - +.cognitiveservices.azure.com
+    - +.cognosys.ai
     - +.cohere.ai
     - +.cohere.com
+    - +.colossyan.com
+    - +.comet.com
     - +.comfy.org
     - +.comfyci.org
     - +.comfyregistry.org
     - +.commandcode.ai
+    - +.connectedpapers.com
+    - +.consensus.app
+    - +.console.mistral.ai
     - +.context7.com
+    - +.continue.dev
+    - +.convai.com
+    - +.copilot-proxy.githubusercontent.com
     - +.copilot-stg.com
+    - +.copilot-telemetry-service.githubusercontent.com
+    - +.copilot-telemetry.githubusercontent.com
+    - +.copilot-workspace.githubnext.com
     - +.copilot.cloud.microsoft
     - +.copilot.com
     - +.copilot.microsoft.com
+    - +.copilotprodattachments.blob.core.windows.net
+    - +.copy.ai
+    - +.copyleaks.com
     - +.coze.com
+    - +.create.xyz
     - +.crewai.com
     - +.crixet.com
     - +.cursor-cdn.com
@@ -74,97 +144,211 @@ payload:
     - +.cursor.sh
     - +.cursorapi.com
     - +.cursorvm.com
+    - +.d-id.com
+    - +.daily-cloudcode-pa.googleapis.com
+    - +.databutton.com
+    - +.decagon.ai
+    - +.decktopus.com
+    - +.deepbrain.io
+    - +.deepgram.com
+    - +.deepinfra.com
+    - +.deepl.com
+    - +.deeplearning.ai
     - +.deepmind.com
     - +.deepmind.google
     - +.deepwiki.com
     - +.deepwiki.org
+    - +.descript.com
+    - +.designer.microsoft.com
     - +.devin.ai
+    - +.devv.ai
     - +.diabrowser.com
     - +.diabrowser.engineering
     - +.dify.ai
     - +.dola.com
     - +.dreamgen.com
+    - +.dreamstudio.ai
     - +.duck.ai
+    - +.duckduckgo.ai
+    - +.dust.tt
+    - +.edenai.co
+    - +.elai.io
     - +.elevenlabs.com
     - +.elevenlabs.io
     - +.elevenlabsusercontent.com
+    - +.elicit.com
     - +.envato-static.com
     - +.envato.com
     - +.envatousercontent.com
+    - +.europe-west1-aiplatform.googleapis.com
+    - +.europe-west4-aiplatform.googleapis.com
+    - +.evoto.ai
+    - +.exa.ai
+    - +.factory.ai
     - +.fal.ai
+    - +.fal.run
+    - +.fast.ai
+    - +.fathom.video
+    - +.fireflies.ai
+    - +.firefly.adobe.com
+    - +.fireworks.ai
+    - +.fish.audio
+    - +.flair.ai
+    - +.fliki.ai
     - +.flow.google
     - +.flow.google.com
+    - +.flowith.io
     - +.g.ai
+    - +.gamma.app
     - +.gateway.ai.cloudflare.com
     - +.geller-pa.googleapis.com
     - +.gemini.google
     - +.gemini.google.com
     - +.gemini.gstatic.com
+    - +.geminiweb-pa.clients.google.com
     - +.gemma.ai
     - +.generativeai.google
     - +.generativelanguage.googleapis.com
+    - +.genmo.ai
+    - +.genspark.ai
+    - +.getimg.ai
     - +.githubcopilot.com
+    - +.gladia.io
+    - +.glean.com
+    - +.gowinston.ai
+    - +.gptzero.me
+    - +.grain.com
+    - +.grammarly.com
+    - +.granola.ai
+    - +.graphite.dev
     - +.grazie.ai
     - +.grazie.aws.intellij.net
+    - +.greptile.com
     - +.grok.com
     - +.grok.x.com
     - +.grokbot.com
     - +.grokipedia.com
     - +.groq.com
     - +.h2o.ai
+    - +.hailuoai.video
+    - +.haiper.ai
+    - +.harvey.ai
+    - +.headshotpro.com
+    - +.hebbia.ai
+    - +.hedra.com
+    - +.helicone.ai
+    - +.heygen.com
     - +.hf.co
     - +.hf.space
     - +.host.livekit.cloud
     - +.huggingface.co
+    - +.huggingface.com
+    - +.humanloop.com
+    - +.hyperbolic.xyz
+    - +.hyperwriteai.com
+    - +.iask.ai
     - +.ideogram.ai
+    - +.imagine.art
+    - +.inference.ai.azure.com
+    - +.inflection.ai
+    - +.invideo.io
+    - +.inworld.ai
+    - +.iris.ai
+    - +.jan.ai
+    - +.janitorai.com
     - +.jasper.ai
     - +.jetbrains.ai
     - +.jules.google
     - +.jules.google.com
+    - +.kaggle.com
+    - +.kagi.com
+    - +.kaiber.ai
     - +.kimi.ai
     - +.kiro.dev
+    - +.kits.ai
+    - +.kling-ai.com
+    - +.kling.ai
     - +.klingai.com
+    - +.komo.ai
     - +.krea.ai
+    - +.krisp.ai
     - +.labs.google
     - +.labs.google.com
     - +.labstailwind.pa.googleapis.com
+    - +.lalal.ai
+    - +.lamini.ai
     - +.langchain.com
+    - +.langfuse.com
+    - +.languagetool.org
+    - +.lavender.ai
     - +.leonardo.ai
+    - +.letsenhance.io
+    - +.lex.page
+    - +.lexica.art
+    - +.lindy.ai
+    - +.litellm.ai
+    - +.litmaps.com
     - +.liveperson.net
     - +.llama.com
+    - +.lmarena.ai
     - +.lmstudio.ai
+    - +.loudly.com
+    - +.lovable.app
     - +.lovable.dev
     - +.lovart.ai
     - +.lpsnmedia.net
+    - +.ltx.studio
     - +.lumalabs.ai
+    - +.mage.space
+    - +.magic.dev
+    - +.magnific.ai
     - +.magnific.com
     - +.makersuite.google.com
     - +.manus.im
     - +.manuscdn.com
     - +.marscode.com
+    - +.mem.ai
     - +.meta.ai
     - +.metaaiusercontent.com
     - +.metaaivm.com
     - +.midjourney.com
     - +.minimax.io
     - +.mistral.ai
+    - +.mistral.com
+    - +.modal.com
+    - +.models.ai.azure.com
+    - +.moises.ai
+    - +.monica.im
     - +.moonshot.ai
+    - +.moonvalley.com
+    - +.motion.app
     - +.mozilla.ai
+    - +.mubert.com
+    - +.murf.ai
     - +.muse.ai
+    - +.napkin.ai
+    - +.nebius.com
+    - +.neptune.ai
+    - +.neural.love
+    - +.nightcafe.studio
+    - +.notdiamond.ai
     - +.notebook.google
     - +.notebook.google.com
+    - +.notebooklm-pa.googleapis.com
     - +.notebooklm.google
     - +.notebooklm.google.com
     - +.notebooklm.googleapis.com
     - +.notegpt.io
     - +.nousresearch.com
     - +.novelai.net
+    - +.novita.ai
     - +.oaistatic.com
     - +.oaistatsig.com
     - +.oaiusercontent.com
     - +.ollama.com
     - +.opal.google
     - +.opal.google.com
+    - +.openai.azure.com
     - +.openai.com
     - +.openai.com.cdn.cloudflare.net
     - +.openai.org
@@ -173,56 +357,175 @@ payload:
     - +.openart.ai
     - +.openclaw.ai
     - +.opencode.ai
+    - +.openpipe.ai
     - +.openrouter.ai
     - +.openspec.dev
+    - +.opus.pro
+    - +.originality.ai
+    - +.otter.ai
     - +.oystermercury.top
+    - +.palette.fm
+    - +.pebblely.com
     - +.perplexity.ai
     - +.perplexity.com
     - +.phind.com
+    - +.photoroom.com
     - +.pi.ai
+    - +.pictory.ai
     - +.pika.art
+    - +.pitch.com
+    - +.pixai.art
+    - +.pixverse.ai
     - +.plannotator.ai
+    - +.play.ai
+    - +.playground.com
+    - +.plusdocs.com
+    - +.podcast.adobe.com
+    - +.podcastle.ai
     - +.poe.com
     - +.poecdn.net
+    - +.polybuzz.ai
+    - +.poolside.ai
+    - +.portkey.ai
+    - +.ppl-ai-file-upload.s3.amazonaws.com
     - +.pplx-res.cloudinary.com
     - +.pplx.ai
+    - +.predibase.com
+    - +.presentations.ai
     - +.proactivebackend-pa.googleapis.com
+    - +.production-copilot-host-westus.webpubsub.azure.com
+    - +.promptfoo.dev
+    - +.prompthero.com
+    - +.promptlayer.com
+    - +.prowritingaid.com
     - +.qoder.com
+    - +.qodo.ai
+    - +.quillbot.com
     - +.qwen.ai
     - +.qwen.com
     - +.qwenlm.ai
+    - +.reclaim.ai
+    - +.recraft.ai
+    - +.refact.ai
+    - +.reflect.app
+    - +.reka.ai
+    - +.relevanceai.com
+    - +.remini.ai
+    - +.remove.bg
     - +.replicate.com
+    - +.replicate.delivery
+    - +.replika.ai
+    - +.replika.com
+    - +.replit.com
+    - +.requesty.ai
+    - +.researchrabbit.ai
+    - +.resemble.ai
+    - +.respeecher.com
+    - +.retellai.com
     - +.robinfrontend-pa.googleapis.com
+    - +.roocode.com
     - +.runwayml.com
+    - +.rytr.me
+    - +.sambanova.ai
+    - +.same.new
+    - +.sana.ai
+    - +.scispace.com
+    - +.scite.ai
+    - +.seaart.ai
     - +.searchgpt.com
+    - +.semanticscholar.org
+    - +.serper.dev
+    - +.services.ai.azure.com
+    - +.shortwave.com
     - +.sider.ai
+    - +.sierra.ai
+    - +.skywork.ai
+    - +.smith.langchain.com
     - +.sora.com
+    - +.soundraw.io
+    - +.sourcegraph.com
+    - +.sourcery.ai
+    - +.speechify.com
+    - +.speechmatics.com
+    - +.spicychat.ai
     - +.spicywriter.com
+    - +.stability.ai
+    - +.stackblitz.com
+    - +.stealthgpt.ai
     - +.stitch.withgoogle.com
+    - +.sudowrite.com
     - +.suno.ai
     - +.suno.com
+    - +.superagent.sh
+    - +.superhuman.com
+    - +.supermaven.com
+    - +.synthesia.io
+    - +.synthflow.ai
     - +.syntx.ai
     - +.tabbit.ai
     - +.tabnine.com
     - +.talkai.info
+    - +.talkie-ai.com
+    - +.tana.inc
     - +.tapnow.ai
+    - +.taskade.com
+    - +.tavily.com
+    - +.tavus.io
+    - +.tensor.art
     - +.themeforest.net
+    - +.tldv.io
+    - +.together.ai
+    - +.together.xyz
+    - +.tome.app
+    - +.topazlabs.com
     - +.trae.ai
     - +.tripo3d.ai
     - +.turn.livekit.cloud
+    - +.turnitin.com
     - +.typesafe.ai
+    - +.typeset.io
     - +.udio.com
+    - +.undermind.ai
     - +.undetectable.ai
+    - +.upscayl.org
+    - +.us-central1-aiplatform.googleapis.com
+    - +.us-east4-aiplatform.googleapis.com
+    - +.us-west1-aiplatform.googleapis.com
     - +.v0.app
+    - +.v0.com
     - +.v0.dev
+    - +.vanceai.com
+    - +.vapi.ai
+    - +.veed.io
+    - +.vellum.ai
     - +.vibes.ai
+    - +.vidnoz.com
+    - +.vidu.com
+    - +.vidu.studio
+    - +.viggle.ai
+    - +.voice.ai
+    - +.voiceflow.com
+    - +.wandb.ai
+    - +.wandb.com
+    - +.warp.dev
+    - +.wellsaidlabs.com
     - +.windsurf.build
     - +.windsurf.com
+    - +.withmartian.com
+    - +.wombo.ai
+    - +.wondercraft.ai
+    - +.wonderdynamics.com
+    - +.wordtune.com
+    - +.writer.com
+    - +.writesonic.com
     - +.x.ai
+    - +.yodayo.com
     - +.you.com
     - +.youmind.ai
     - +.youmind.com
     - +.youmind.site
+    - +.zed.dev
+    - +.zerogpt.com
     - ai.google.dev
     - aicode.clients.google.com
     - aicode.clients6.google.com

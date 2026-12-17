@@ -12,7 +12,7 @@ FlClash / mihomo（Clash.Meta）分流规则文件仓库。
 | `MyProxy.yaml` | domain | 自定义代理白名单（手工维护） | `proxy` |
 | `ads.yaml` | domain | 通用广告 / 追踪域名（MetaCubeX `category-ads-all`） | `广告`（默认 REJECT） |
 | `ads-fanqie.yaml` | classical | 番茄小说 / 字节系广告专项（由 `adrules/fanqie.txt` 转换） | `广告` |
-| `ai.yaml` | domain | OpenAI / Anthropic / Gemini / Perplexity / Grok / Cursor / Copilot 等 | `AI` |
+| `ai.yaml` | domain | 海外 AI 服务全集：对话大模型（OpenAI/Anthropic/Gemini/Grok/Perplexity/Mistral 等）/ AI 编程（Cursor/Windsurf/Copilot/Devin 等）/ 图像（Midjourney/Flux/Ideogram 等）/ 视频（Runway/Pika/HeyGen 等）/ 音频（ElevenLabs/Suno 等）/ 学术 / 智能体 / 模型 API，共 550+ 域名 | `AI` |
 | `google.yaml` | domain | Google 全系 | `Google` |
 | `google-cn.yaml` | domain | Google 中国大陆可直连域名 | `DIRECT` |
 | `youtube.yaml` | domain | YouTube | `YouTube` |

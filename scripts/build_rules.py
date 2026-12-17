@@ -42,21 +42,162 @@ DOMAIN_RE = re.compile(r"^(?:\+\.)?[a-z0-9_](?:[a-z0-9._-]*[a-z0-9_])?$")
 # 手工补充（全部使用 +. 后缀写法；Exact 域名直接写域名）
 # --------------------------------------------------------------------------------------
 
-AI_EXTRA = [
-    "+.openai.com", "+.chatgpt.com", "+.oaistatic.com", "+.oaiusercontent.com", "+.sora.com",
-    "+.anthropic.com", "+.claude.ai", "+.claudeusercontent.com",
-    "+.perplexity.ai", "+.pplx.ai", "+.pplx-res.cloudinary.com",
-    "+.grok.com", "+.x.ai", "+.meta.ai",
-    "+.midjourney.com", "+.suno.com", "+.suno.ai", "+.udio.com", "+.runwayml.com",
-    "+.civitai.com", "+.replicate.com", "+.fal.ai", "+.groq.com", "+.mistral.ai", "+.cohere.com",
-    "+.character.ai", "+.openrouter.ai", "+.elevenlabs.io",
-    "+.klingai.com", "+.krea.ai", "+.ideogram.ai", "+.leonardo.ai", "+.lumalabs.ai", "+.pika.art",
-    "+.v0.dev", "+.v0.app", "+.lovable.dev", "+.bolt.new",
-    "+.windsurf.com", "+.codeium.com", "+.tabnine.com", "+.blackbox.ai", "+.phind.com", "+.you.com", "+.pi.ai",
-    "+.copilot.microsoft.com", "+.deepmind.com", "+.deepmind.google",
-    "+.notebooklm.google.com", "+.notebooklm.googleapis.com", "+.labs.google", "+.jules.google",
-    "+.aistudio.google.com", "+.makersuite.google.com", "+.generativelanguage.googleapis.com",
+# 对话 / 通用大模型 / 搜索 / 写作 / 翻译 / 角色陪伴 / AI 检测
+AI_CHAT_EXTRA = [
+    "+.openai.com", "+.chatgpt.com", "+.oaistatic.com", "+.oaiusercontent.com",
+    "+.sora.com", "+.chat.com", "+.searchgpt.com", "+.openai.org",
+    "+.openaimerge.com", "+.openaifoundation.org", "+.anthropic.com", "+.claude.ai",
+    "+.claude.com", "+.claudeusercontent.com", "+.claude.app", "+.claude.dev",
+    "+.claude.site", "+.claude.new", "+.clau.de", "+.anthropic.team",
+    "+.gemini.google.com", "+.gemini.google", "+.bard.google.com", "+.aistudio.google.com",
+    "+.ai.studio", "+.makersuite.google.com", "+.generativelanguage.googleapis.com", "+.deepmind.com",
+    "+.deepmind.google", "+.labs.google", "+.labs.google.com", "+.notebooklm.google.com",
+    "+.notebooklm.google", "+.notebooklm.googleapis.com", "+.notebooklm-pa.googleapis.com", "+.jules.google.com",
+    "+.jules.google", "+.flow.google.com", "+.flow.google", "+.opal.google.com",
+    "+.opal.google", "+.stitch.withgoogle.com", "+.ai.google.dev", "+.antigravity.google.com",
+    "+.antigravity.google", "+.antigravity.googleapis.com", "+.antigravity-pa.googleapis.com", "+.gemini.gstatic.com",
+    "+.cloudcode-pa.googleapis.com", "+.daily-cloudcode-pa.googleapis.com", "+.cloudaicompanion.googleapis.com", "+.aicode.googleapis.com",
+    "+.aicode.clients.google.com", "+.aida.googleapis.com", "+.aisandbox-pa.googleapis.com", "+.alkalimakersuite-pa.clients.google.com",
+    "+.alkalimakersuite-pa.clients6.google.com", "+.alkalicore-pa.clients.google.com", "+.appsgenaiserver-pa.googleapis.com", "+.geminiweb-pa.clients.google.com",
+    "+.geller-pa.googleapis.com", "+.proactivebackend-pa.googleapis.com", "+.robinfrontend-pa.googleapis.com", "+.labstailwind.pa.googleapis.com",
+    "+.x.ai", "+.grok.com", "+.grok.x.com", "+.grokbot.com",
+    "+.grokipedia.com", "+.meta.ai", "+.ai.meta.com", "+.aidemos.meta.com",
+    "+.metaaiusercontent.com", "+.metaaivm.com", "+.mistral.ai", "+.chat.mistral.ai",
+    "+.console.mistral.ai", "+.mistral.com", "+.cohere.com", "+.cohere.ai",
+    "+.perplexity.ai", "+.perplexity.com", "+.pplx.ai", "+.pplx-res.cloudinary.com",
+    "+.ppl-ai-file-upload.s3.amazonaws.com", "+.pi.ai", "+.poe.com", "+.poecdn.net",
+    "+.you.com", "+.phind.com", "+.duck.ai", "+.duckduckgo.ai",
+    "+.reka.ai", "+.inflection.ai", "+.adept.ai", "+.ai21.com",
+    "+.aleph-alpha.com", "+.writer.com", "+.jasper.ai", "+.copy.ai",
+    "+.writesonic.com", "+.rytr.me", "+.sudowrite.com", "+.novelai.net",
+    "+.hyperwriteai.com", "+.wordtune.com", "+.quillbot.com", "+.grammarly.com",
+    "+.prowritingaid.com", "+.languagetool.org", "+.deepl.com", "+.lex.page",
+    "+.talkai.info", "+.sider.ai", "+.monica.im", "+.harvey.ai",
+    "+.glean.com", "+.sierra.ai", "+.dust.tt", "+.hebbia.ai",
+    "+.cerebras.ai", "+.groq.com", "+.together.ai", "+.together.xyz",
+    "+.fireworks.ai", "+.deepinfra.com", "+.replicate.com", "+.replicate.delivery",
+    "+.huggingface.co", "+.hf.co", "+.hf.space", "+.huggingface.com",
+    "+.openrouter.ai", "+.ollama.com", "+.lmstudio.ai", "+.jan.ai",
+    "+.anythingllm.com", "+.dify.ai", "+.langchain.com", "+.smith.langchain.com",
+    "+.llama.com", "+.nousresearch.com", "+.moonshot.ai", "+.kimi.ai",
+    "+.qwen.ai", "+.qwen.com", "+.qwenlm.ai", "+.minimax.io",
+    "+.klingai.com", "+.kling-ai.com", "+.kling.ai", "+.hailuoai.video",
+    "+.coze.com", "+.marscode.com", "+.trae.ai", "+.cici.com",
+    "+.ciciai.com", "+.ciciaicdn.com", "+.dola.com", "+.tabbit.ai",
+    "+.manus.im", "+.manuscdn.com", "+.genspark.ai", "+.flowith.io",
+    "+.skywork.ai", "+.devv.ai", "+.komo.ai", "+.iask.ai",
+    "+.andisearch.com", "+.kagi.com", "+.lmarena.ai", "+.artificialanalysis.ai",
+    "+.arena.ai", "+.deepwiki.com", "+.deepwiki.org", "+.exa.ai",
+    "+.tavily.com", "+.serper.dev", "+.character.ai", "+.janitorai.com",
+    "+.chub.ai", "+.spicychat.ai", "+.talkie-ai.com", "+.polybuzz.ai",
+    "+.chai-research.com", "+.replika.com", "+.replika.ai", "+.gptzero.me",
+    "+.originality.ai", "+.copyleaks.com", "+.zerogpt.com", "+.gowinston.ai",
+    "+.turnitin.com", "+.undetectable.ai", "+.stealthgpt.ai",
 ]
+
+# AI 编程 / 代码助手 / 智能体 IDE / 应用生成
+AI_CODE_EXTRA = [
+    "+.cursor.com", "+.cursor.sh", "+.cursor-cdn.com", "+.cursorapi.com",
+    "+.cursorvm.com", "+.windsurf.com", "+.windsurf.build", "+.codeium.com",
+    "+.codeiumdata.com", "+.tabnine.com", "+.blackbox.ai", "+.cline.bot",
+    "+.roocode.com", "+.continue.dev", "+.aider.chat", "+.opencode.ai",
+    "+.openclaw.ai", "+.ampcode.com", "+.warp.dev", "+.zed.dev",
+    "+.jetbrains.ai", "+.grazie.ai", "+.grazie.aws.intellij.net", "+.qodo.ai",
+    "+.codium.ai", "+.coderabbit.ai", "+.greptile.com", "+.graphite.dev",
+    "+.sourcery.ai", "+.codegen.com", "+.factory.ai", "+.magic.dev",
+    "+.poolside.ai", "+.augmentcode.com", "+.supermaven.com", "+.sourcegraph.com",
+    "+.all-hands.dev", "+.refact.ai", "+.devin.ai", "+.cognition.ai",
+    "+.replit.com", "+.lovable.dev", "+.lovable.app", "+.bolt.new",
+    "+.stackblitz.com", "+.v0.dev", "+.v0.app", "+.v0.com",
+    "+.same.new", "+.create.xyz", "+.builder.io", "+.databutton.com",
+    "+.qoder.com", "+.kiro.dev", "+.githubcopilot.com", "+.copilot-proxy.githubusercontent.com",
+    "+.copilot-telemetry.githubusercontent.com", "+.copilot-telemetry-service.githubusercontent.com", "+.copilot-workspace.githubnext.com", "+.copilot.com",
+    "+.copilot.microsoft.com", "+.copilot.cloud.microsoft", "+.copilot-stg.com", "+.copilotprodattachments.blob.core.windows.net",
+    "+.production-copilot-host-westus.webpubsub.azure.com", "+.designer.microsoft.com", "+.firefly.adobe.com",
+]
+
+# 图像生成 / 修图 / 设计
+AI_IMAGE_EXTRA = [
+    "+.midjourney.com", "+.ideogram.ai", "+.leonardo.ai", "+.krea.ai",
+    "+.playground.com", "+.recraft.ai", "+.stability.ai", "+.bfl.ai",
+    "+.civitai.com", "+.tensor.art", "+.seaart.ai", "+.nightcafe.studio",
+    "+.dreamstudio.ai", "+.clipdrop.co", "+.magnific.com", "+.magnific.ai",
+    "+.topazlabs.com", "+.upscayl.org", "+.openart.ai", "+.getimg.ai",
+    "+.lumalabs.ai", "+.photoroom.com", "+.remove.bg", "+.cleanup.pictures",
+    "+.pebblely.com", "+.flair.ai", "+.palette.fm", "+.vanceai.com",
+    "+.letsenhance.io", "+.evoto.ai", "+.artbreeder.com", "+.wombo.ai",
+    "+.pixai.art", "+.yodayo.com", "+.mage.space", "+.lexica.art",
+    "+.prompthero.com", "+.imagine.art", "+.headshotpro.com", "+.aragon.ai",
+    "+.neural.love", "+.remini.ai",
+]
+
+# 视频生成 / 数字人
+AI_VIDEO_EXTRA = [
+    "+.runwayml.com", "+.pika.art", "+.pixverse.ai", "+.haiper.ai",
+    "+.genmo.ai", "+.moonvalley.com", "+.synthesia.io", "+.heygen.com",
+    "+.d-id.com", "+.colossyan.com", "+.elai.io", "+.tavus.io",
+    "+.captions.ai", "+.descript.com", "+.opus.pro", "+.veed.io",
+    "+.invideo.io", "+.pictory.ai", "+.fliki.ai", "+.kaiber.ai",
+    "+.wondercraft.ai", "+.hedra.com", "+.viggle.ai", "+.ltx.studio",
+    "+.wonderdynamics.com", "+.akool.com", "+.deepbrain.io", "+.vidu.com",
+    "+.vidu.studio", "+.vidnoz.com",
+]
+
+# 音频 / 音乐 / 语音合成 / 会议记录
+AI_AUDIO_EXTRA = [
+    "+.elevenlabs.io", "+.elevenlabs.com", "+.elevenlabsusercontent.com", "+.suno.com",
+    "+.suno.ai", "+.udio.com", "+.mubert.com", "+.soundraw.io",
+    "+.aiva.ai", "+.boomy.com", "+.loudly.com", "+.beatoven.ai",
+    "+.lalal.ai", "+.moises.ai", "+.kits.ai", "+.murf.ai",
+    "+.play.ai", "+.resemble.ai", "+.respeecher.com", "+.speechify.com",
+    "+.wellsaidlabs.com", "+.deepgram.com", "+.assemblyai.com", "+.speechmatics.com",
+    "+.gladia.io", "+.otter.ai", "+.fireflies.ai", "+.tldv.io",
+    "+.grain.com", "+.fathom.video", "+.granola.ai", "+.krisp.ai",
+    "+.podcastle.ai", "+.podcast.adobe.com", "+.auphonic.com", "+.cleanvoice.ai",
+    "+.cartesia.ai", "+.voice.ai", "+.fish.audio",
+]
+
+# 学术研究 / 论文检索 / 学习平台
+AI_RESEARCH_EXTRA = [
+    "+.elicit.com", "+.consensus.app", "+.scispace.com", "+.typeset.io",
+    "+.semanticscholar.org", "+.researchrabbit.ai", "+.connectedpapers.com", "+.undermind.ai",
+    "+.scite.ai", "+.iris.ai", "+.litmaps.com", "+.alphaxiv.org",
+    "+.kaggle.com", "+.deeplearning.ai", "+.fast.ai",
+]
+
+# 智能体 / 自动化 / 办公协作
+AI_AGENT_EXTRA = [
+    "+.lindy.ai", "+.relevanceai.com", "+.beam.ai", "+.cognosys.ai",
+    "+.superagent.sh", "+.crewai.com", "+.botpress.com", "+.voiceflow.com",
+    "+.vapi.ai", "+.retellai.com", "+.bland.ai", "+.synthflow.ai",
+    "+.inworld.ai", "+.convai.com", "+.mem.ai", "+.reflect.app",
+    "+.tana.inc", "+.sana.ai", "+.decagon.ai", "+.gamma.app",
+    "+.tome.app", "+.beautiful.ai", "+.decktopus.com", "+.presentations.ai",
+    "+.plusdocs.com", "+.pitch.com", "+.napkin.ai", "+.taskade.com",
+    "+.motion.app", "+.reclaim.ai", "+.superhuman.com", "+.shortwave.com",
+    "+.lavender.ai",
+]
+
+# 模型 API / 推理基础设施 / 云 AI 端点
+AI_INFRA_EXTRA = [
+    "+.fal.ai", "+.fal.run", "+.portkey.ai", "+.helicone.ai",
+    "+.litellm.ai", "+.requesty.ai", "+.withmartian.com", "+.notdiamond.ai",
+    "+.openpipe.ai", "+.braintrust.dev", "+.langfuse.com", "+.promptlayer.com",
+    "+.humanloop.com", "+.vellum.ai", "+.promptfoo.dev", "+.wandb.com",
+    "+.wandb.ai", "+.neptune.ai", "+.comet.com", "+.arize.com",
+    "+.baseten.co", "+.modal.com", "+.anyscale.com", "+.predibase.com",
+    "+.clarifai.com", "+.edenai.co", "+.aimlapi.com", "+.novita.ai",
+    "+.hyperbolic.xyz", "+.nebius.com", "+.sambanova.ai", "+.lamini.ai",
+    "+.openai.azure.com", "+.cognitiveservices.azure.com", "+.services.ai.azure.com", "+.inference.ai.azure.com",
+    "+.models.ai.azure.com", "+.aiplatform.googleapis.com", "+.us-central1-aiplatform.googleapis.com", "+.us-east4-aiplatform.googleapis.com",
+    "+.us-west1-aiplatform.googleapis.com", "+.europe-west1-aiplatform.googleapis.com", "+.europe-west4-aiplatform.googleapis.com", "+.asia-southeast1-aiplatform.googleapis.com",
+    "+.asia-northeast1-aiplatform.googleapis.com", "+.asia-east1-aiplatform.googleapis.com",
+]
+
+AI_EXTRA = (
+    AI_CHAT_EXTRA + AI_CODE_EXTRA + AI_IMAGE_EXTRA + AI_VIDEO_EXTRA
+    + AI_AUDIO_EXTRA + AI_RESEARCH_EXTRA + AI_AGENT_EXTRA + AI_INFRA_EXTRA
+)
 
 SOCIAL_OVERSEAS_EXTRA = [
     # 海外社交补充（geosite 未覆盖或容易漏的）
@@ -145,7 +286,7 @@ DOMAIN_RULES = {
         "extra": [],
     },
     "ai": {
-        "desc": "AI 服务：OpenAI / Anthropic / Gemini / Perplexity / Grok / Cursor / Copilot 等",
+        "desc": "海外 AI 服务全集：对话大模型 / AI 编程 / 图像 / 视频 / 音频 / 学术 / 智能体 / 模型 API",
         "geosite": [
             "category-ai-chat-!cn", "openai", "anthropic", "google-gemini",
             "perplexity", "xai", "cursor", "github-copilot", "poe", "huggingface",
