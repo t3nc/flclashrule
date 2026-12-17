@@ -58,15 +58,29 @@ AI_EXTRA = [
     "+.aistudio.google.com", "+.makersuite.google.com", "+.generativelanguage.googleapis.com",
 ]
 
-SOCIAL_EXTRA = [
-    # 海外补充（geosite 未覆盖或容易漏的）
+SOCIAL_OVERSEAS_EXTRA = [
+    # 海外社交补充（geosite 未覆盖或容易漏的）
     "+.snapchat.com", "+.snap.com", "+.sc-cdn.net", "+.snapchat.net",
     "+.threads.net", "+.threads.com",
     "+.mastodon.social", "+.mastodon.online", "+.joinmastodon.org",
-    # 国内社交：走「社交媒体」组以控制 IP 归属地；CDN 域名已在 MyDriect.yaml 中直连
+    "+.bereal.com",
+]
+
+# 国内社交：走「社交媒体」组以控制 IP 归属地；CDN 域名已在 MyDriect.yaml 中直连
+SOCIAL_CN_EXTRA = [
     "+.douyin.com", "+.iesdouyin.com", "+.amemv.com", "+.snssdk.com",
     "+.xiaohongshu.com", "+.xhslink.com",
     "+.weibo.com", "+.weibo.cn", "+.weibo.com.cn",
+]
+
+# Microsoft geosite 里夹带了 GitHub / npm / NuGet 等开发者域名，
+# 若不剔除会导致 GitHub 命中 Microsoft 组（例如 Microsoft 组被设为直连时 GitHub 直接失效）
+MICROSOFT_EXCLUDE_CONTAINS = ["github", "copilot"]
+MICROSOFT_EXCLUDE_DOMAINS = [
+    "gh.io", "ghe.com", "ghcr.io", "git.io", "repo.new",
+    "npmjs.com", "npmjs.org", "npm.community", "nuget.org", "nugettest.org",
+    "opensource.guide", "dependabot.com", "octocaptcha.com", "myoctocat.com",
+    "thegithubshop.com", "github-api.arkoselabs.com",
 ]
 
 STREAMING_EXTRA = [
@@ -158,14 +172,19 @@ DOMAIN_RULES = {
         "geosite": ["twitter", "x"],
         "extra": [],
     },
+    "social-cn": {
+        "desc": "国内社交平台（抖音 / 小红书 / 微博）：API 走代理以控制 IP 归属地，CDN 已在 MyDriect.yaml 直连",
+        "geosite": [],
+        "extra": SOCIAL_CN_EXTRA,
+    },
     "social-media": {
-        "desc": "海外社交平台 + 国内社交平台（抖音 / 小红书 / 微博，用于 IP 归属地控制）",
+        "desc": "海外社交平台：Facebook / Instagram / WhatsApp / TikTok / Reddit / Discord / LinkedIn 等",
         "geosite": [
             "category-social-media-!cn", "facebook", "instagram", "whatsapp", "threads",
             "tiktok", "reddit", "linkedin", "discord", "pinterest", "bluesky", "tumblr",
             "signal", "line",
         ],
-        "extra": SOCIAL_EXTRA,
+        "extra": SOCIAL_OVERSEAS_EXTRA,
     },
     "streaming": {
         "desc": "流媒体：Netflix / Disney+ / HBO / Prime Video / Hulu / Spotify / Twitch 等",
@@ -185,9 +204,11 @@ DOMAIN_RULES = {
         "extra": GAMES_EXTRA,
     },
     "microsoft": {
-        "desc": "Microsoft / Office / Windows 服务（来源：meta-rules-dat geosite microsoft）",
+        "desc": "Microsoft / Office / Windows 服务（来源：meta-rules-dat geosite microsoft，已剔除 GitHub 系域名，交由 developer 规则处理）",
         "geosite": ["microsoft"],
         "extra": [],
+        "exclude_contains": MICROSOFT_EXCLUDE_CONTAINS,
+        "exclude_domains": MICROSOFT_EXCLUDE_DOMAINS,
     },
     "microsoft-cn": {
         "desc": "Microsoft 中国大陆域名（直连，放在 Microsoft 服务组之前）",
@@ -285,28 +306,49 @@ def norm_domain(entry: str):
     return e
 
 
+def is_excluded(entry: str, rule: dict) -> bool:
+    """检查域名条目是否命中该规则的排除名单（entry 形如 +.foo.com 或 foo.com）。"""
+    base = entry[2:] if entry.startswith("+.") else entry
+    for kw in rule.get("exclude_contains", []):
+        if kw in base:
+            return True
+    for d in rule.get("exclude_domains", []):
+        if base == d or base.endswith("." + d):
+            return True
+    return False
+
+
 def domain_entries(rule_name: str, rule: dict, geosite_texts: dict):
     entries = set()
     skipped = []
+    excluded = []
     for name in rule["geosite"]:
         for raw in parse_payload(geosite_texts[name]):
             e = norm_domain(raw)
-            if e:
-                entries.add(e)
-            else:
+            if not e:
                 skipped.append(f"{name}: {raw}")
+            elif is_excluded(e, rule):
+                excluded.append(e)
+            else:
+                entries.add(e)
     for raw in rule.get("extra", []):
         e = norm_domain(raw)
-        if e:
-            entries.add(e)
-        else:
+        if not e:
             skipped.append(f"extra: {raw}")
+        elif is_excluded(e, rule):
+            excluded.append(e)
+        else:
+            entries.add(e)
     for s in skipped:
         print(f"  [warn] {rule_name} 跳过非法域名条目: {s}", file=sys.stderr)
+    if excluded:
+        print(f"  [info] {rule_name} 排除 {len(excluded)} 条（与其它规则集重叠，已移交对应规则集）")
     return sorted(entries)
 
 
 def write_domain_file(path: Path, entries, desc: str, sources):
+    if not sources:
+        sources = ["本脚本 EXTRA（手工维护）"]
     header = [
         f"{desc}",
         "由 scripts/build_rules.py 自动生成，请勿手动修改本文件（自定义条目请写到 MyDriect.yaml / MyProxy.yaml 或脚本 EXTRA 中）",

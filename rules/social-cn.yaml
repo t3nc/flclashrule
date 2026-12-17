@@ -1,0 +1,13 @@
+# 国内社交平台（抖音 / 小红书 / 微博）：API 走代理以控制 IP 归属地，CDN 已在 MyDriect.yaml 直连
+# 由 scripts/build_rules.py 自动生成，请勿手动修改本文件（自定义条目请写到 MyDriect.yaml / MyProxy.yaml 或脚本 EXTRA 中）
+# 数据来源: 本脚本 EXTRA（手工维护）
+payload:
+    - +.amemv.com
+    - +.douyin.com
+    - +.iesdouyin.com
+    - +.snssdk.com
+    - +.weibo.cn
+    - +.weibo.com
+    - +.weibo.com.cn
+    - +.xhslink.com
+    - +.xiaohongshu.com

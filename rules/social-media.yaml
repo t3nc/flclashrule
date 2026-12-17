@@ -1,4 +1,4 @@
-# 海外社交平台 + 国内社交平台（抖音 / 小红书 / 微博，用于 IP 归属地控制）
+# 海外社交平台：Facebook / Instagram / WhatsApp / TikTok / Reddit / Discord / LinkedIn 等
 # 由 scripts/build_rules.py 自动生成，请勿手动修改本文件（自定义条目请写到 MyDriect.yaml / MyProxy.yaml 或脚本 EXTRA 中）
 # 数据来源: MetaCubeX/meta-rules-dat geosite/category-social-media-!cn ; MetaCubeX/meta-rules-dat geosite/facebook ; MetaCubeX/meta-rules-dat geosite/instagram ; MetaCubeX/meta-rules-dat geosite/whatsapp ; MetaCubeX/meta-rules-dat geosite/threads ; MetaCubeX/meta-rules-dat geosite/tiktok ; MetaCubeX/meta-rules-dat geosite/reddit ; MetaCubeX/meta-rules-dat geosite/linkedin ; MetaCubeX/meta-rules-dat geosite/discord ; MetaCubeX/meta-rules-dat geosite/pinterest ; MetaCubeX/meta-rules-dat geosite/bluesky ; MetaCubeX/meta-rules-dat geosite/tumblr ; MetaCubeX/meta-rules-dat geosite/signal ; MetaCubeX/meta-rules-dat geosite/line
 payload:
@@ -16,7 +16,6 @@ payload:
     - +.advancediddetection.com
     - +.airhorn.solutions
     - +.airhornbot.com
-    - +.amemv.com
     - +.analytics.facebook.com
     - +.analytics.tiktok.com
     - +.analytics.vk.com
@@ -26,6 +25,7 @@ payload:
     - +.atdmt2.com
     - +.atlasdmt.com
     - +.atlasonepoint.com
+    - +.bereal.com
     - +.bigbeans.solutions
     - +.bizographics.com
     - +.bookstagram.com
@@ -73,7 +73,6 @@ payload:
     - +.dlfacebook.com
     - +.dotfacebook.com
     - +.dotfacebook.net
-    - +.douyin.com
     - +.expresswifi.com
     - +.faacebok.com
     - +.faacebook.com
@@ -415,7 +414,6 @@ payload:
     - +.httpsfacebook.com
     - +.httpwwwfacebook.com
     - +.i.org
-    - +.iesdouyin.com
     - +.ig.me
     - +.igcdn.com
     - +.igsonar.com
@@ -656,7 +654,6 @@ payload:
     - +.snap.com
     - +.snapchat.com
     - +.snapchat.net
-    - +.snssdk.com
     - +.sportsfacebook.com
     - +.sportstream.com
     - +.submarin.online
@@ -763,9 +760,6 @@ payload:
     - +.wa.me
     - +.watchanimeattheoffice.com
     - +.web-instagram.net
-    - +.weibo.cn
-    - +.weibo.com
-    - +.weibo.com.cn
     - +.whatsapp-plus.info
     - +.whatsapp-plus.me
     - +.whatsapp-plus.net
@@ -787,8 +781,6 @@ payload:
     - +.wwwinstagram.com
     - +.wwwmfacebook.com
     - +.x.com
-    - +.xhslink.com
-    - +.xiaohongshu.com
     - +.zuckerberg.com
     - +.zuckerberg.net
     - adblogger.vk.com

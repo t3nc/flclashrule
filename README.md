@@ -18,7 +18,8 @@ FlClash / mihomo（Clash.Meta）分流规则文件仓库。
 | `youtube.yaml` | domain | YouTube | `YouTube` |
 | `telegram.yaml` | classical | Telegram 域名 + 官方 IP 段 | `Telegram` |
 | `twitter.yaml` | domain | X / Twitter | `Twitter` |
-| `social-media.yaml` | domain | 海外社交 + 国内社交（抖音 / 小红书 / 微博，CDN 另走直连） | `社交媒体` |
+| `social-media.yaml` | domain | 海外社交：Facebook / Instagram / WhatsApp / TikTok / Reddit / Discord / LinkedIn 等 | `社交媒体` |
+| `social-cn.yaml` | domain | 国内社交（抖音 / 小红书 / 微博）：API 走代理控制 IP 归属地，CDN 在 `MyDriect.yaml` 直连 | `社交媒体` |
 | `streaming.yaml` | domain | Netflix / Disney+ / HBO / Prime Video / Spotify / Twitch 等 | `流媒体` |
 | `games.yaml` | domain | Steam / Epic / EA / Ubisoft / Blizzard / PS / Xbox / Switch / Riot 等 | `游戏平台` |
 | `microsoft.yaml` | domain | Microsoft / Office / Windows | `Microsoft` |
