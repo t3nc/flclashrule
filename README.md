@@ -8,7 +8,7 @@ FlClash / mihomo（Clash.Meta）分流规则文件仓库。
 
 | 文件 | 行为 | 内容 | 建议策略组 |
 | --- | --- | --- | --- |
-| `MyDriect.yaml` | domain | 自定义直连白名单（手工维护，优先级最高）：自有域名、Cloudflare、Google 中国接口、国内 CDN 等 | `DIRECT` |
+| `MyDriect.yaml` | domain | 自定义直连白名单（手工维护，优先级最高）：自有域名、Cloudflare、Google 中国接口、GitHub 加速镜像（gh-proxy / ghproxy 等）、国内 CDN 等 | `DIRECT` |
 | `MyProxy.yaml` | domain | 自定义代理白名单（手工维护） | `proxy` |
 | `ads.yaml` | domain | 通用广告 / 追踪域名兜底（MetaCubeX `category-ads-all`，916 条） | `广告`（默认 REJECT） |
 | `ads-fanqie.yaml` | classical | 番茄小说 / 字节系广告专项（由 `adrules/fanqie.txt` 转换） | `广告` |
