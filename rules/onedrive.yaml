@@ -1,0 +1,20 @@
+# OneDrive / SharePoint（来源：meta-rules-dat geosite onedrive）
+# 由 scripts/build_rules.py 自动生成，请勿手动修改本文件（自定义条目请写到 MyDriect.yaml / MyProxy.yaml 或脚本 EXTRA 中）
+# 数据来源: MetaCubeX/meta-rules-dat geosite/onedrive
+payload:
+    - +.1drv.com
+    - +.livefilestore.com
+    - +.microsoftpersonalcontent.com
+    - +.oneclient.sfx.ms
+    - +.onedrive
+    - +.onedrive.com
+    - +.onedrive.live.com
+    - +.onedriveupdater
+    - +.photos.live.com
+    - +.sharepoint.cn
+    - +.sharepoint.com
+    - +.sharepointonline.com
+    - +.skydrive.wns.windows.com
+    - +.spoprod-a.akamaihd.net
+    - +.storage.live.com
+    - +.storage.msn.com

@@ -1,0 +1,36 @@
+# 番茄小说 / 字节系广告专项拦截（classical 规则）
+# 由 scripts/build_rules.py 从 adrules/fanqie.txt（AdGuard 语法）转换生成，请修改源文件后重新构建
+payload:
+    - DOMAIN-SUFFIX,activity-ag.awemeughun.com
+    - DOMAIN-SUFFIX,adim.pinduoduo.com
+    - DOMAIN-SUFFIX,apd-pcdnwxlogin.teg.tencent-cloud.net
+    - DOMAIN-SUFFIX,api.iegadp.qq.com
+    - DOMAIN-SUFFIX,bytedance.com
+    - DOMAIN-SUFFIX,bytegoofy.com
+    - DOMAIN-SUFFIX,byteorge.com
+    - DOMAIN-SUFFIX,default.ixigua.com
+    - DOMAIN-SUFFIX,dig.bdurl.net
+    - DOMAIN-SUFFIX,i-lq.snssdk.com
+    - DOMAIN-SUFFIX,i.snssdk.com
+    - DOMAIN-SUFFIX,is.snssdk.com
+    - DOMAIN-SUFFIX,mcs.snssdk.com
+    - DOMAIN-SUFFIX,msync-im1-vip6-std.easemob.com
+    - DOMAIN-SUFFIX,novelapp.ixigua.com
+    - DOMAIN-SUFFIX,p6-ad-sign.byteimg.com
+    - DOMAIN-SUFFIX,p9-ad-sign.byteimg.com
+    - DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+    - DOMAIN-SUFFIX,pglstatp-toutiao.com
+    - DOMAIN-SUFFIX,security-lq.snssdk.com
+    - DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
+    - DOMAIN-SUFFIX,tnc3-aliec2.snssdk.com
+    - DOMAIN-SUFFIX,tnc3-alisc1.snssdk.com
+    - DOMAIN-SUFFIX,toutiao-frontier.snssdk.com
+    - DOMAIN-SUFFIX,v6-novelapp.ixigua.com
+    - DOMAIN-SUFFIX,whoami.akamai.net
+    - DOMAIN-SUFFIX,zijieapi.com
+    - IP-CIDR,101.36.166.16/32,no-resolve
+    - IP-CIDR,117.71.105.23/32,no-resolve
+    - IP-CIDR,117.92.229.188/32,no-resolve
+    - IP-CIDR,180.96.2.114/32,no-resolve
+    - IP-CIDR,218.94.207.205/32,no-resolve
+    - IP-CIDR,49.71.37.101/32,no-resolve

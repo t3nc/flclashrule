@@ -1,0 +1,32 @@
+# X / Twitter（来源：meta-rules-dat geosite twitter + x）
+# 由 scripts/build_rules.py 自动生成，请勿手动修改本文件（自定义条目请写到 MyDriect.yaml / MyProxy.yaml 或脚本 EXTRA 中）
+# 数据来源: MetaCubeX/meta-rules-dat geosite/twitter ; MetaCubeX/meta-rules-dat geosite/x
+payload:
+    - +.ads-twitter.com
+    - +.cms-twdigitalassets.com
+    - +.grok.com
+    - +.grokbot.com
+    - +.grokipedia.com
+    - +.periscope.tv
+    - +.pscp.tv
+    - +.t.co
+    - +.tellapart.com
+    - +.tweetdeck.com
+    - +.twimg.com
+    - +.twitpic.com
+    - +.twitter.biz
+    - +.twitter.com
+    - +.twitter.jp
+    - +.twitter.map.fastly.net
+    - +.twittercommunity.com
+    - +.twitterflightschool.com
+    - +.twitterinc.com
+    - +.twitteroauth.com
+    - +.twitterstat.us
+    - +.twtrdns.net
+    - +.twttr.com
+    - +.twttr.net
+    - +.twvid.com
+    - +.vine.co
+    - +.x.ai
+    - +.x.com

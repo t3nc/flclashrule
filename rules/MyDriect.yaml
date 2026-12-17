@@ -1,4 +1,7 @@
+# 自定义直连规则（手工维护，优先级高于广告拦截与各服务分流）
+# 行为：domain
 payload:
+    # ---- 原有自定义直连 ----
     - www.notion.so
     - +.notion.so
     - +.etsy.com
@@ -21,6 +24,7 @@ payload:
     - dns.adguard.com
     - d.adguard-dns.com
     - +.d.adguard-dns.com
+    - +.adguard.org
     - ypojie.com
     - +.ypojie.com
     - mini4k.io
@@ -30,3 +34,35 @@ payload:
     - hchance.com
     - +.hchance.com
     - +.gofile.io
+    # ---- 机场 / 自建 / 工具域名 ----
+    - decision.startlux.com
+    - lab.ytdeepsea.com
+    - +.tdnsdl1.cn
+    - +.eo-edgefunctions7.com
+    - +.vfbhg.cn
+    - +.sudatech.store
+    - +.fengwo.info
+    # ---- Microsoft / 游戏 中国大陆域名 ----
+    - +.mp.microsoft.com
+    - cdn.winget.microsoft.com
+    - +.battlenet.com.cn
+    - +.blizzard.cn
+    - +.epicgames.cn
+    # ---- 国内代码托管 ----
+    - +.gitee.com
+    # ---- Cloudflare 直连（原配置行为） ----
+    - +.cloudflare.com
+    # ---- 社交 / 视频 CDN 直连（配合「社交媒体」代理组：API 走代理，CDN 直连） ----
+    - +.byteimg.com
+    - +.bytedance.com
+    - +.bytedns.net
+    - +.bytefcdn.com
+    - +.bytecdntp.com
+    - +.douyinpic.com
+    - +.douyinstatic.com
+    - +.douyinvod.com
+    - +.douyincdn.com
+    - +.pstatp.com
+    - +.xhscdn.com
+    - +.weibocdn.com
+    - +.sinaimg.cn
