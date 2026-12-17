@@ -25,7 +25,7 @@ FlClash / mihomo（Clash.Meta）分流规则文件仓库。
 | `games.yaml` | domain | Steam / Epic / EA / Ubisoft / Blizzard / PS / Xbox / Switch / Riot 等 | `游戏平台` |
 | `microsoft.yaml` | domain | Microsoft 基础服务：Windows / Office / Teams / Bing / 账户登录等（Copilot 等 AI 由 `ai.yaml` 先命中走 `AI`） | `DIRECT` |
 | `microsoft-cn.yaml` | domain | Microsoft 中国大陆域名 | `DIRECT` |
-| `onedrive.yaml` | domain | OneDrive / SharePoint | `DIRECT` |
+| `onedrive.yaml` | domain | OneDrive / SharePoint（实测 onedrive.live.com / 1drv.com 国内被重置，保留走 `OneDrive` 组） | `OneDrive` |
 | `apple.yaml` | domain | Apple 服务 | `Apple` |
 | `apple-cn.yaml` | domain | Apple 中国大陆域名 | `DIRECT` |
 | `developer.yaml` | domain | GitHub / GitLab / npm / PyPI / Docker / 文档站等 | `开发者` |

@@ -1,14 +1,9 @@
 # 自定义代理规则（手工维护，优先级高于各服务分流组）
 # 行为：domain
+# 说明：只保留实测国内直连不可达的域名（apkmirror / linux.do 直连超时）；
+#       其余原代理条目（微软边缘/登录、Nexus CDN、googleapis.cn）经实测可直连，已迁至 MyDriect.yaml
 payload:
-    # ---- 原有自定义代理 ----
     - www.apkmirror.com
     - +.apkmirror.com
     - linux.do
     - +.linux.do
-    # ---- Microsoft / 登录相关：固定走代理（不受 Microsoft 组=直连 影响） ----
-    - +.edge.microsoft.com
-    - config.edge.skype.com
-    - +.api.cdp.microsoft.com
-    - login.live.com
-    - supporter-files.nexus-cdn.com

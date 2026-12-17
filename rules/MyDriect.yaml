@@ -33,6 +33,14 @@ payload:
     - +.znbcode.com
     # ---- Google 中国可直连接口 ----
     - +.googleapis.cn
+    # ---- 海外可直连：微软边缘 / 登录 / 更新（实测直连可达） ----
+    - edge.microsoft.com
+    - +.edge.microsoft.com
+    - config.edge.skype.com
+    - +.api.cdp.microsoft.com
+    - login.live.com
+    # ---- 海外可直连：Nexus Mods CDN ----
+    - supporter-files.nexus-cdn.com
     # ---- 机场 / 自建 / 工具域名 ----
     - decision.startlux.com
     - lab.ytdeepsea.com
