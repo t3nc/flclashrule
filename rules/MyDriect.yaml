@@ -58,6 +58,18 @@ payload:
     - +.epicgames.cn
     # ---- 国内代码托管 ----
     - +.gitee.com
+    # ---- GitHub 加速镜像（拉取规则文件 / release 等，避免落入 MATCH 走代理） ----
+    - +.gh-proxy.org
+    - +.gh-proxy.com
+    - +.gh-proxy.net
+    - +.ghproxy.net
+    - +.ghproxy.cn
+    - +.ghproxy.com
+    - +.ghproxy.org
+    - +.boki.moe
+    - +.ghps.cc
+    - +.kkgithub.com
+    - gh.llkk.cc
     # ---- Cloudflare 直连（原配置行为，补齐 Cloudflare 自家服务域名） ----
     - +.cloudflare.com
     - +.cloudflare-dns.com
