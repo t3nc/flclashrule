@@ -12,5 +12,3 @@ payload:
     - +.api.cdp.microsoft.com
     - login.live.com
     - supporter-files.nexus-cdn.com
-    # ---- Google CN 接口改走代理（原配置行为） ----
-    - +.googleapis.cn

@@ -8,23 +8,24 @@ FlClash / mihomo（Clash.Meta）分流规则文件仓库。
 
 | 文件 | 行为 | 内容 | 建议策略组 |
 | --- | --- | --- | --- |
-| `MyDriect.yaml` | domain | 自定义直连白名单（手工维护，优先级最高） | `DIRECT` |
+| `MyDriect.yaml` | domain | 自定义直连白名单（手工维护，优先级最高）：自有域名、Cloudflare、Google 中国接口、国内 CDN 等 | `DIRECT` |
 | `MyProxy.yaml` | domain | 自定义代理白名单（手工维护） | `proxy` |
 | `ads.yaml` | domain | 通用广告 / 追踪域名（MetaCubeX `category-ads-all`） | `广告`（默认 REJECT） |
 | `ads-fanqie.yaml` | classical | 番茄小说 / 字节系广告专项（由 `adrules/fanqie.txt` 转换） | `广告` |
-| `ai.yaml` | domain | 海外 AI 服务全集：对话大模型（OpenAI/Anthropic/Gemini/Grok/Perplexity/Mistral 等）/ AI 编程（Cursor/Windsurf/Copilot/Devin 等）/ 图像（Midjourney/Flux/Ideogram 等）/ 视频（Runway/Pika/HeyGen 等）/ 音频（ElevenLabs/Suno 等）/ 学术 / 智能体 / 模型 API，共 550+ 域名 | `AI` |
+| `ai.yaml` | domain | 海外 AI 服务全集：对话大模型（OpenAI/Anthropic/Gemini/Grok/Perplexity/Mistral 等）/ AI 编程（Cursor/Windsurf/Copilot/Devin 等）/ 图像（Midjourney/Flux/Ideogram 等）/ 视频（Runway/Pika/HeyGen 等）/ 音频（ElevenLabs/Suno 等）/ 学术 / 智能体 / 模型 API，共 600+ 域名 | `AI` |
+| `ai-cn.yaml` | domain | 国内 AI 服务：DeepSeek / 豆包 / 通义 / 元宝 / Kimi / 智谱 / MiniMax / 可灵 / Trae 等（MetaCubeX `category-ai-cn`） | `DIRECT` |
 | `google.yaml` | domain | Google 全系 | `Google` |
 | `google-cn.yaml` | domain | Google 中国大陆可直连域名 | `DIRECT` |
 | `youtube.yaml` | domain | YouTube | `YouTube` |
 | `telegram.yaml` | classical | Telegram 域名 + 官方 IP 段 | `Telegram` |
 | `twitter.yaml` | domain | X / Twitter | `Twitter` |
 | `social-media.yaml` | domain | 海外社交：Facebook / Instagram / WhatsApp / TikTok / Reddit / Discord / LinkedIn 等 | `社交媒体` |
-| `social-cn.yaml` | domain | 国内社交（抖音 / 小红书 / 微博）：API 走代理控制 IP 归属地，CDN 在 `MyDriect.yaml` 直连 | `社交媒体` |
+| `social-cn.yaml` | domain | 国内社交（抖音 / 小红书 / 微博）：全部直连（CDN 在 `MyDriect.yaml` 直连） | `DIRECT` |
 | `streaming.yaml` | domain | Netflix / Disney+ / HBO / Prime Video / Spotify / Twitch 等 | `流媒体` |
 | `games.yaml` | domain | Steam / Epic / EA / Ubisoft / Blizzard / PS / Xbox / Switch / Riot 等 | `游戏平台` |
-| `microsoft.yaml` | domain | Microsoft / Office / Windows | `Microsoft` |
+| `microsoft.yaml` | domain | Microsoft 基础服务：Windows / Office / Teams / Bing / 账户登录等（Copilot 等 AI 由 `ai.yaml` 先命中走 `AI`） | `DIRECT` |
 | `microsoft-cn.yaml` | domain | Microsoft 中国大陆域名 | `DIRECT` |
-| `onedrive.yaml` | domain | OneDrive / SharePoint | `OneDrive` |
+| `onedrive.yaml` | domain | OneDrive / SharePoint | `DIRECT` |
 | `apple.yaml` | domain | Apple 服务 | `Apple` |
 | `apple-cn.yaml` | domain | Apple 中国大陆域名 | `DIRECT` |
 | `developer.yaml` | domain | GitHub / GitLab / npm / PyPI / Docker / 文档站等 | `开发者` |

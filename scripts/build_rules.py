@@ -114,6 +114,7 @@ AI_CODE_EXTRA = [
     "+.copilot-telemetry.githubusercontent.com", "+.copilot-telemetry-service.githubusercontent.com", "+.copilot-workspace.githubnext.com", "+.copilot.com",
     "+.copilot.microsoft.com", "+.copilot.cloud.microsoft", "+.copilot-stg.com", "+.copilotprodattachments.blob.core.windows.net",
     "+.production-copilot-host-westus.webpubsub.azure.com", "+.designer.microsoft.com", "+.firefly.adobe.com",
+    "+.microsoft.ai",
 ]
 
 # 图像生成 / 修图 / 设计 / 3D
@@ -215,7 +216,7 @@ SOCIAL_OVERSEAS_EXTRA = [
     "+.bereal.com",
 ]
 
-# 国内社交：走「社交媒体」组以控制 IP 归属地；CDN 域名已在 MyDriect.yaml 中直连
+# 国内社交：全部直连（与 GEOSITE,cn 口径一致；CDN 域名已在 MyDriect.yaml 中直连）
 SOCIAL_CN_EXTRA = [
     "+.douyin.com", "+.iesdouyin.com", "+.amemv.com", "+.snssdk.com",
     "+.xiaohongshu.com", "+.xhslink.com",
@@ -301,6 +302,11 @@ DOMAIN_RULES = {
         ],
         "extra": AI_EXTRA,
     },
+    "ai-cn": {
+        "desc": "国内 AI 服务（来源：meta-rules-dat geosite category-ai-cn）：全部直连",
+        "geosite": ["category-ai-cn"],
+        "extra": [],
+    },
     "google": {
         "desc": "Google 服务（来源：meta-rules-dat geosite google）",
         "geosite": ["google"],
@@ -322,7 +328,7 @@ DOMAIN_RULES = {
         "extra": [],
     },
     "social-cn": {
-        "desc": "国内社交平台（抖音 / 小红书 / 微博）：API 走代理以控制 IP 归属地，CDN 已在 MyDriect.yaml 直连",
+        "desc": "国内社交平台（抖音 / 小红书 / 微博）：全部直连（CDN 亦直连）",
         "geosite": [],
         "extra": SOCIAL_CN_EXTRA,
     },

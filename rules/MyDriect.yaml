@@ -25,11 +25,14 @@ payload:
     - +.ypojie.com
     - mini4k.io
     - +.mini4k.io
-    - microsoft.ai
-    - +.microsoft.ai
     - hchance.com
     - +.hchance.com
     - +.gofile.io
+    # ---- 海外可直连：自有域名 ----
+    - znbcode.com
+    - +.znbcode.com
+    # ---- Google 中国可直连接口 ----
+    - +.googleapis.cn
     # ---- 机场 / 自建 / 工具域名 ----
     - decision.startlux.com
     - lab.ytdeepsea.com
@@ -46,9 +49,19 @@ payload:
     - +.epicgames.cn
     # ---- 国内代码托管 ----
     - +.gitee.com
-    # ---- Cloudflare 直连（原配置行为） ----
+    # ---- Cloudflare 直连（原配置行为，补齐 Cloudflare 自家服务域名） ----
     - +.cloudflare.com
-    # ---- 社交 / 视频 CDN 直连（配合「社交媒体」代理组：API 走代理，CDN 直连） ----
+    - +.cloudflare-dns.com
+    - +.one.one.one.one
+    - +.cloudflareclient.com
+    - +.cloudflareinsights.com
+    - +.cloudflarechallenge.com
+    - +.cloudflareportal.com
+    - +.cloudflareok.com
+    - +.cloudflarecp.com
+    - +.cloudflaressl.com
+    - +.cloudflare-ipfs.com
+    # ---- 国内社交 / 视频 CDN 直连（国内域名全部直连） ----
     - +.byteimg.com
     - +.bytedance.com
     - +.bytedns.net
