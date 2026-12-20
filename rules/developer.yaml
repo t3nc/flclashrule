@@ -524,6 +524,7 @@ payload:
     - +.serverfault.com
     - +.servicetalk.io
     - +.sf.net
+    - +.shadcn.com
     - +.shellcheck.net
     - +.shields.io
     - +.skills.sh
@@ -593,6 +594,7 @@ payload:
     - +.tortoisegit.org
     - +.trello.com
     - +.trellocdn.com
+    - +.turborepo.dev
     - +.turborepo.org
     - +.ubuntu-touch.io
     - +.ubuntu.com
@@ -604,13 +606,17 @@ payload:
     - +.universalscalablefirmware.org
     - +.unpkg.com
     - +.uwpcommunitytoolkit.com
+    - +.v0.app
+    - +.v0.com
     - +.v8.dev
     - +.v8project.org
     - +.vagrantcloud.com
     - +.vagrantup.com
     - +.vaultproject.io
     - +.vercel-dns.com
+    - +.vercel-insights.com
     - +.vercel-status.com
+    - +.vercel-storage.com
     - +.vercel.app
     - +.vercel.blog
     - +.vercel.com
