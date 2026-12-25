@@ -6,6 +6,7 @@ payload:
     - +.a0.dev
     - +.adept.ai
     - +.agentclientprotocol.com
+    - +.ai.dev
     - +.ai.google.dev
     - +.ai.meta.com
     - +.ai.studio
@@ -566,13 +567,17 @@ payload:
     - +.youmind.site
     - +.zed.dev
     - +.zerogpt.com
-    - ai.google.dev
     - aicode.clients.google.com
     - aicode.clients6.google.com
+    - aicode.googleapis.com
+    - aida.googleapis.com
+    - aisandbox-pa.googleapis.com
     - alkalicore-pa.clients.google.com
     - alkalicore-pa.clients6.google.com
     - alkalimakersuite-pa.clients.google.com
     - alkalimakersuite-pa.clients6.google.com
+    - alkalimakersuiteapplets.pa.clients.google.com
+    - alkalimakersuiteapplets.pa.clients6.google.com
     - antigravity-pa.googleapis.com
     - antigravity.googleapis.com
     - antigravity.static.usercontent.goog
@@ -588,9 +593,12 @@ payload:
     - copilot-workspace.githubnext.com
     - copilotprodattachments.blob.core.windows.net
     - daily-cloudcode-pa.googleapis.com
+    - geller-pa.googleapis.com
     - geminiweb-pa.clients.google.com
     - geminiweb-pa.clients6.google.com
+    - generativelanguage.googleapis.com
     - http-intake.logs.us5.datadoghq.com
+    - labstailwind.pa.googleapis.com
     - notebooklm-pa.googleapis.com
     - notebooklm.googleapis.com
     - o1158394.ingest.us.sentry.io
@@ -606,8 +614,10 @@ payload:
     - openaicomproductionae4b.blob.core.windows.net
     - ppl-ai-file-upload.s3.amazonaws.com
     - pplx-res.cloudinary.com
+    - proactivebackend-pa.googleapis.com
     - production-copilot-host-westus.webpubsub.azure.com
     - production-openaicom-storage.azureedge.net
+    - robinfrontend-pa.googleapis.com
     - servd-anthropic-website.b-cdn.net
     - webchannel-alkalimakersuite-pa.clients.google.com
     - webchannel-alkalimakersuite-pa.clients6.google.com
