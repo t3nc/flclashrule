@@ -492,6 +492,7 @@ payload:
     - +.stability.ai
     - +.stackblitz.com
     - +.stealthgpt.ai
+    - +.stitch.google.com
     - +.stitch.withgoogle.com
     - +.sudowrite.com
     - +.suno.ai
@@ -619,5 +620,6 @@ payload:
     - production-openaicom-storage.azureedge.net
     - robinfrontend-pa.googleapis.com
     - servd-anthropic-website.b-cdn.net
+    - stitch.googleapis.com
     - webchannel-alkalimakersuite-pa.clients.google.com
     - webchannel-alkalimakersuite-pa.clients6.google.com
