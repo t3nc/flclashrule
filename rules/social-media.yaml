@@ -11,11 +11,16 @@ payload:
     - +.acheter-followers-instagram.com
     - +.acheterdesfollowersinstagram.com
     - +.acheterfollowersinstagram.com
+    - +.ads-api.tiktok.com
+    - +.ads-sg.tiktok.com
     - +.ads-twitter.com
+    - +.ads.tiktok.com
     - +.adv.vk.com
     - +.advancediddetection.com
     - +.airhorn.solutions
     - +.airhornbot.com
+    - +.alive.bar
+    - +.analytics-sg.tiktok.com
     - +.analytics.facebook.com
     - +.analytics.tiktok.com
     - +.analytics.vk.com
@@ -723,6 +728,7 @@ payload:
     - +.twvid.com
     - +.userapi.com
     - +.userapi.ru
+    - +.utopia.cool
     - +.viewpointsfromfacebook.com
     - +.vine.co
     - +.vk-analytics.ru
@@ -786,6 +792,7 @@ payload:
     - +.zuckerberg.net
     - adblogger.vk.com
     - adblogger.vk.ru
+    - ads-api.twitter.com
     - ads.vk.com
     - ads.vk.ru
     - adv.vk.ru
